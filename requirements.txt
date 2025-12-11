@@ -1,5 +1,5 @@
-# Telegram Bot
-python-telegram-bot==20.7
+# Telegram Bot (match local dev version)
+python-telegram-bot==22.5
 
 # MongoDB Driver (sync version)
 pymongo[srv]==4.9.1
@@ -11,3 +11,6 @@ python-dotenv==1.0.1
 motor==3.5.1
 
 # (no need to pin httpx, it'll be pulled automatically)
+
+# Keep-alive web server
+aiohttp==3.10.10
